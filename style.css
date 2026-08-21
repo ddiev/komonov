@@ -1,0 +1,346 @@
+* {
+    box-sizing: border-box;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+nav {
+   display:flex;
+   gap: 100px;  
+   align-items: center;
+   justify-content: center;
+   flex-wrap: wrap;
+   padding: 10px 20px;
+}
+
+nav img {
+    width: 100px;
+}
+
+ul{
+    display:flex;
+    list-style: none;
+    gap: 50px;
+}
+
+
+body{
+    font-size: 20px;
+}
+
+.orderbtn {
+    background-color: rgb(202, 184, 23);
+    text-decoration: none;
+    border-radius: 50px;
+    color: white;
+    padding: 10px 40px;
+}
+.MINECRAFT img{
+    width: 700px;
+
+
+}
+
+
+.MINECRAFT {
+   display: flex; 
+   justify-content: center; 
+   align-items: center; 
+
+}
+.roblox {
+    text-decoration: none;
+    background-color: rgb(255, 94, 0);
+    border-radius: 50px;
+    color: white;
+    padding: 10px 40px;
+    font-size: 27px; 
+}
+.MINECRAFT h2 { 
+    font-size: 40px;
+    width: 500px;
+}
+.MINECRAFT p {
+    font-size: 32px;
+    width: 500px;
+}
+.brawl { 
+    display: flex;
+    gap: 50px;
+   justify-content: center;
+    margin-top: 50px;
+}
+.brawl p {
+    width: 200px;
+}
+.stars {
+     display: flex;
+    gap: 50px;
+   justify-content: center;
+   background-color: rgba(255, 102, 0, 0.705);
+   border-radius: 50px;
+    gap: 300px;
+    margin: 100px;
+}
+
+.stars img {
+    width: 350px;
+
+}
+.stars p {
+    width: 250px;
+}
+.stars h2 {
+    font-size: 50px;
+}
+.sba {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 400px;
+    background-color: rgb(120, 2, 255);
+}
+.sba h2 {
+    color: white;
+}
+
+.sba p {
+    color: white;
+}
+
+.con {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.con img {
+    width: 650PX;
+}
+.con h2 {
+   font-size: 55PX;
+}
+
+.con p {
+    font-size: 25PX;
+}
+.dog {
+   display: flex;
+   flex-wrap: wrap;
+   width: 800px;
+    gap: 40px;
+    
+}
+
+
+.sda {
+ display: flex;
+ justify-content: center;
+align-items: stretch;
+margin: 40px;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   Адаптивность: планшет
+   ========================================================== */
+@media (max-width: 1024px) {
+    body {
+        font-size: 18px;
+    }
+
+    nav {
+        gap: 30px;
+    }
+    ul {
+        gap: 25px;
+    }
+
+    .MINECRAFT {
+        flex-wrap: wrap;
+        gap: 30px;
+        padding: 0 20px;
+        text-align: center;
+    }
+    .MINECRAFT img {
+        width: 100%;
+        max-width: 500px;
+    }
+    .MINECRAFT h2 {
+        width: 100%;
+        max-width: 500px;
+        font-size: 32px;
+    }
+    .MINECRAFT p {
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+        font-size: 26px;
+    }
+
+    .brawl {
+        flex-wrap: wrap;
+        gap: 40px;
+        padding: 0 20px;
+    }
+
+    .stars {
+        flex-wrap: wrap;
+        gap: 40px;
+        margin: 60px 20px;
+        padding: 20px;
+    }
+    .stars img {
+        max-width: 350px;
+    }
+
+    .sba {
+        gap: 60px;
+        padding: 30px 20px;
+        text-align: center;
+        flex-wrap: wrap;
+    }
+
+    .dog {
+        width: 100%;
+        max-width: 700px;
+        justify-content: center;
+    }
+    .dog img {
+        width: 30%;
+    }
+
+    .sda {
+        flex-wrap: wrap;
+        margin: 30px 20px;
+        gap: 30px;
+    }
+
+    .con {
+        flex-wrap: wrap;
+        gap: 30px;
+        padding: 0 20px;
+        text-align: center;
+        justify-content: center;
+    }
+    .con img {
+        max-width: 400px;
+    }
+}
+
+/* ==========================================================
+   Адаптивность: телефон
+   ========================================================== */
+@media (max-width: 600px) {
+    body {
+        font-size: 16px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        text-align: center;
+    }
+    .orderbtn {
+        padding: 8px 25px;
+    }
+
+    .MINECRAFT {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 30px;
+    }
+    .MINECRAFT h2 {
+        font-size: 26px;
+    }
+    .MINECRAFT p {
+        font-size: 20px;
+    }
+    .roblox {
+        padding: 10px 18px;
+        font-size: 20px;
+    }
+
+    .brawl {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        margin-top: 50px;
+    }
+    .brawl p {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .stars {
+        flex-direction: column;
+        border-radius: 25px;
+        align-items: center;
+        gap: 20px;
+        margin: 30px 15px;
+    }
+    .stars img {
+        max-width: 280px;
+    }
+    .stars h2 {
+        font-size: 30px;
+    }
+
+    .sba {
+        flex-direction: column;
+        gap: 25px;
+    }
+    .sba h2 {
+        font-size: 26px;
+    }
+
+    .dog {
+        justify-content: center;
+        gap: 15px;
+    }
+    .dog img {
+        width: 40%;
+    }
+
+    .sda {
+        flex-direction: column;
+        align-items: center;
+        margin: 20px 15px;
+    }
+
+    .con {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .con h2 {
+        font-size: 34px;
+    }
+    .con p {
+        font-size: 18px;
+    }
+}
